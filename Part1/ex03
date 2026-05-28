@@ -1,0 +1,3 @@
+string1 = 'lEeiam hi to the'
+print(string1)
+print(string1.lower())

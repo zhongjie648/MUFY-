@@ -1,0 +1,6 @@
+names = ['tom', 'jerry','b', 'c', 'p']
+print(names)
+print(names[0])
+print(names[4])
+print(names[-1])
+print(names[2:4])
